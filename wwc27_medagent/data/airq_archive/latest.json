@@ -1,21 +1,21 @@
 {
- "pulled_at": "2026-12-27T16:04:36+00:00",
+ "pulled_at": "2026-12-27T23:43:04+00:00",
  "records": [
   {
    "source": "openmeteo",
    "venue": "rio_de_janeiro",
-   "retrieved_at": "2026-12-27T16:04:36+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:04+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 15.1,
-    "pm10": 17.2,
-    "no2": 2.9,
-    "o3": 201.0
+    "pm2_5": 22.7,
+    "pm10": 27.8,
+    "no2": 14.5,
+    "o3": 118.0
    },
    "detail": {
-    "co": 258.0,
+    "co": 223.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
@@ -26,7 +26,7 @@
   {
    "source": "openaq",
    "venue": "rio_de_janeiro",
-   "retrieved_at": "2026-12-27T16:04:36+00:00",
+   "retrieved_at": "2026-12-27T23:43:05+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -40,52 +40,52 @@
      {
       "name": "Tijuca",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "São Cristóvão",
       "last": "2024-12-09T11:00:00Z",
-      "age_hours": 17957.1
+      "age_hours": 17964.7
      },
      {
       "name": "Presidente Vargas",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "Campo de Santana",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "Centro",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "Praça XV",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "MAM",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "Copacabana",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "Quintino",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      },
      {
       "name": "Engenheiro Leal",
       "last": "2026-12-11T22:00:00Z",
-      "age_hours": 378.1
+      "age_hours": 385.7
      }
     ],
     "n_stale": 20,
@@ -100,22 +100,22 @@
   {
    "source": "waqi",
    "venue": "rio_de_janeiro",
-   "retrieved_at": "2026-12-27T16:04:37+00:00",
-   "observed_at": "2026-12-27T12:00:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:05+00:00",
+   "observed_at": "2026-12-27T20:00:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
     "pm2_5": null,
     "pm10": null,
-    "no2": 4.6,
-    "o3": 41.9
+    "no2": 7.4,
+    "o3": 19.5
    },
    "values_ugm3_est": {
     "pm2_5": null
    },
    "detail": {
-    "aqi": 42,
+    "aqi": 20,
     "station": "Guaratinguetá, São Paulo, Brazil",
     "station_km": 201.3,
     "max_station_km": 50.0,
@@ -131,29 +131,29 @@
   {
    "source": "openmeteo",
    "venue": "sao_paulo",
-   "retrieved_at": "2026-12-27T16:04:37+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:06+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 15.7,
-    "pm10": 18.4,
-    "no2": 3.5,
-    "o3": 178.0
+    "pm2_5": 13.4,
+    "pm10": 15.4,
+    "no2": 11.9,
+    "o3": 81.0
    },
    "detail": {
-    "co": 243.0,
+    "co": 235.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
    "attribution": "Air-quality data from Open-Meteo (open-meteo.com), based on CAMS (Copernicus Atmosphere Monitoring Service) ENSEMBLE data.",
    "city": "Sao Paulo",
-   "planning_band": "moderate"
+   "planning_band": "good"
   },
   {
    "source": "openaq",
    "venue": "sao_paulo",
-   "retrieved_at": "2026-12-27T16:04:38+00:00",
+   "retrieved_at": "2026-12-27T23:43:06+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -167,52 +167,52 @@
      {
       "name": "Itaquera",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      },
      {
       "name": "Itaim Paulista",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      },
      {
       "name": "S.André-Capuava",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      },
      {
       "name": "Guarulhos-Paço Municipal",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      },
      {
       "name": "São Caetano do Sul",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      },
      {
       "name": "Mooca",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      },
      {
       "name": "Guarulhos-Pimentas",
       "last": "2022-10-04T19:00:00Z",
-      "age_hours": 37077.1
+      "age_hours": 37084.7
      },
      {
       "name": "S.André-Paço Municipal",
       "last": "2017-10-27T18:00:00Z",
-      "age_hours": 80350.1
+      "age_hours": 80357.7
      },
      {
       "name": "Mauá",
       "last": "2023-04-05T17:00:00Z",
-      "age_hours": 32687.1
+      "age_hours": 32694.7
      },
      {
       "name": "Parque D.Pedro II",
       "last": "2023-04-05T20:00:00Z",
-      "age_hours": 32684.1
+      "age_hours": 32691.7
      }
     ],
     "n_stale": 20,
@@ -227,22 +227,22 @@
   {
    "source": "waqi",
    "venue": "sao_paulo",
-   "retrieved_at": "2026-12-27T16:04:38+00:00",
-   "observed_at": "2026-12-27T12:00:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:06+00:00",
+   "observed_at": "2026-12-27T19:00:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": null,
    "values": {
-    "pm2_5": 74,
+    "pm2_5": 30,
     "pm10": null,
     "no2": null,
-    "o3": 30.5
+    "o3": 23.2
    },
    "values_ugm3_est": {
-    "pm2_5": 21.4
+    "pm2_5": 5.4
    },
    "detail": {
-    "aqi": 74,
+    "aqi": 30,
     "station": "Itaquera, São Paulo, Brazil",
     "station_km": 4.0,
     "max_station_km": 50.0,
@@ -254,23 +254,23 @@
    },
    "attribution": "Real-time data via the World Air Quality Index project (aqicn.org) and the originating monitoring agency; non-commercial use with attribution.",
    "city": "Sao Paulo",
-   "planning_band_est": "moderate"
+   "planning_band_est": "good"
   },
   {
    "source": "openmeteo",
    "venue": "brasilia",
-   "retrieved_at": "2026-12-27T16:04:39+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:07+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 2.0,
-    "pm10": 2.1,
-    "no2": 0.7,
-    "o3": 105.0
+    "pm2_5": 5.3,
+    "pm10": 5.4,
+    "no2": 9.7,
+    "o3": 71.0
    },
    "detail": {
-    "co": 111.0,
+    "co": 225.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
@@ -281,7 +281,7 @@
   {
    "source": "openaq",
    "venue": "brasilia",
-   "retrieved_at": "2026-12-27T16:04:39+00:00",
+   "retrieved_at": "2026-12-27T23:43:07+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -296,22 +296,22 @@
   {
    "source": "waqi",
    "venue": "brasilia",
-   "retrieved_at": "2026-12-27T16:04:39+00:00",
-   "observed_at": "2026-12-27T12:00:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:08+00:00",
+   "observed_at": "2026-12-27T20:00:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
-    "pm2_5": 13,
-    "pm10": 12,
+    "pm2_5": 34,
+    "pm10": 26,
     "no2": 5.1,
-    "o3": 28.9
+    "o3": 25.2
    },
    "values_ugm3_est": {
-    "pm2_5": 2.3
+    "pm2_5": 6.1
    },
    "detail": {
-    "aqi": 29,
+    "aqi": 34,
     "station": "São José do Rio Preto, São Paulo, Brazil",
     "station_km": 578.1,
     "max_station_km": 50.0,
@@ -327,18 +327,18 @@
   {
    "source": "openmeteo",
    "venue": "belo_horizonte",
-   "retrieved_at": "2026-12-27T16:04:40+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:08+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 3.0,
-    "pm10": 3.2,
-    "no2": 1.2,
-    "o3": 133.0
+    "pm2_5": 5.2,
+    "pm10": 5.2,
+    "no2": 6.2,
+    "o3": 67.0
    },
    "detail": {
-    "co": 121.0,
+    "co": 132.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
@@ -349,7 +349,7 @@
   {
    "source": "openaq",
    "venue": "belo_horizonte",
-   "retrieved_at": "2026-12-27T16:04:40+00:00",
+   "retrieved_at": "2026-12-27T23:43:09+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -364,22 +364,22 @@
   {
    "source": "waqi",
    "venue": "belo_horizonte",
-   "retrieved_at": "2026-12-27T16:04:41+00:00",
-   "observed_at": "2026-12-27T12:00:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:09+00:00",
+   "observed_at": "2026-12-27T20:00:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
     "pm2_5": null,
     "pm10": null,
-    "no2": 4.6,
-    "o3": 41.9
+    "no2": 7.4,
+    "o3": 19.5
    },
    "values_ugm3_est": {
     "pm2_5": null
    },
    "detail": {
-    "aqi": 42,
+    "aqi": 20,
     "station": "Guaratinguetá, São Paulo, Brazil",
     "station_km": 350.1,
     "max_station_km": 50.0,
@@ -395,18 +395,18 @@
   {
    "source": "openmeteo",
    "venue": "porto_alegre",
-   "retrieved_at": "2026-12-27T16:04:41+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:10+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 5.8,
-    "pm10": 8.4,
-    "no2": 0.7,
-    "o3": 75.0
+    "pm2_5": 9.0,
+    "pm10": 13.6,
+    "no2": 2.9,
+    "o3": 42.0
    },
    "detail": {
-    "co": 81.0,
+    "co": 70.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
@@ -417,7 +417,7 @@
   {
    "source": "openaq",
    "venue": "porto_alegre",
-   "retrieved_at": "2026-12-27T16:04:42+00:00",
+   "retrieved_at": "2026-12-27T23:43:10+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -432,22 +432,22 @@
   {
    "source": "waqi",
    "venue": "porto_alegre",
-   "retrieved_at": "2026-12-27T16:04:42+00:00",
-   "observed_at": "2026-12-27T12:00:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:11+00:00",
+   "observed_at": "2026-12-27T20:00:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
-    "pm2_5": 34,
-    "pm10": 21,
-    "no2": 2.8,
-    "o3": 14.7
+    "pm2_5": 17,
+    "pm10": 14,
+    "no2": 16.5,
+    "o3": 9.4
    },
    "values_ugm3_est": {
-    "pm2_5": 6.1
+    "pm2_5": 3.1
    },
    "detail": {
-    "aqi": 34,
+    "aqi": 17,
     "station": "Sorocaba, São Paulo, Brazil",
     "station_km": 819.3,
     "max_station_km": 50.0,
@@ -463,18 +463,18 @@
   {
    "source": "openmeteo",
    "venue": "salvador",
-   "retrieved_at": "2026-12-27T16:05:15+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:43+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 7.7,
-    "pm10": 11.6,
-    "no2": 1.0,
-    "o3": 65.0
+    "pm2_5": 7.2,
+    "pm10": 10.2,
+    "no2": 3.8,
+    "o3": 34.0
    },
    "detail": {
-    "co": 104.0,
+    "co": 100.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
@@ -485,11 +485,11 @@
   {
    "source": "openaq",
    "venue": "salvador",
-   "retrieved_at": "2026-12-27T16:05:15+00:00",
+   "retrieved_at": "2026-12-27T23:43:43+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
-   "observed_at": "2026-12-27T15:00:00Z",
+   "observed_at": "2026-12-27T23:00:00Z",
    "values": {
     "pm2_5": 0.0
    },
@@ -518,22 +518,22 @@
   {
    "source": "waqi",
    "venue": "salvador",
-   "retrieved_at": "2026-12-27T16:05:16+00:00",
-   "observed_at": "2026-12-27T12:30:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:44+00:00",
+   "observed_at": "2026-12-27T20:30:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
-    "pm2_5": 15.09,
+    "pm2_5": 11.99,
     "pm10": null,
-    "no2": 0.85,
-    "o3": 3.05
+    "no2": 0.91,
+    "o3": 3.85
    },
    "values_ugm3_est": {
-    "pm2_5": 2.7
+    "pm2_5": 2.2
    },
    "detail": {
-    "aqi": 15,
+    "aqi": 12,
     "station": "Laranjeiras, Espírito Santo, Brazil",
     "station_km": 823.6,
     "max_station_km": 50.0,
@@ -549,29 +549,29 @@
   {
    "source": "openmeteo",
    "venue": "recife",
-   "retrieved_at": "2026-12-27T16:05:16+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:45+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 11.1,
-    "pm10": 16.3,
-    "no2": 1.0,
-    "o3": 60.0
+    "pm2_5": 18.4,
+    "pm10": 25.4,
+    "no2": 6.3,
+    "o3": 32.0
    },
    "detail": {
-    "co": 99.0,
+    "co": 129.0,
     "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
    "attribution": "Air-quality data from Open-Meteo (open-meteo.com), based on CAMS (Copernicus Atmosphere Monitoring Service) ENSEMBLE data.",
    "city": "Recife",
-   "planning_band": "good"
+   "planning_band": "moderate"
   },
   {
    "source": "openaq",
    "venue": "recife",
-   "retrieved_at": "2026-12-27T16:05:16+00:00",
+   "retrieved_at": "2026-12-27T23:43:45+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -586,22 +586,22 @@
   {
    "source": "waqi",
    "venue": "recife",
-   "retrieved_at": "2026-12-27T16:05:17+00:00",
-   "observed_at": "2026-12-27T12:30:00-03:00",
+   "retrieved_at": "2026-12-27T23:43:46+00:00",
+   "observed_at": "2026-12-27T20:30:00-03:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
-    "pm2_5": 15.09,
+    "pm2_5": 11.99,
     "pm10": null,
-    "no2": 0.85,
-    "o3": 3.05
+    "no2": 0.91,
+    "o3": 3.85
    },
    "values_ugm3_est": {
-    "pm2_5": 2.7
+    "pm2_5": 2.2
    },
    "detail": {
-    "aqi": 15,
+    "aqi": 12,
     "station": "Laranjeiras, Espírito Santo, Brazil",
     "station_km": 1464.5,
     "max_station_km": 50.0,
@@ -617,19 +617,19 @@
   {
    "source": "openmeteo",
    "venue": "fortaleza",
-   "retrieved_at": "2026-12-27T16:05:17+00:00",
-   "observed_at": "2026-12-27T13:00",
+   "retrieved_at": "2026-12-27T23:43:46+00:00",
+   "observed_at": "2026-12-27T20:00",
    "kind": "model_forecast",
    "units": "ug/m3",
    "values": {
-    "pm2_5": 7.3,
-    "pm10": 11.2,
-    "no2": 0.3,
-    "o3": 45.0
+    "pm2_5": 6.9,
+    "pm10": 10.4,
+    "no2": 1.5,
+    "o3": 37.0
    },
    "detail": {
-    "co": 110.0,
-    "dust": 1.0,
+    "co": 115.0,
+    "dust": 0.0,
     "model": "CAMS via Open-Meteo"
    },
    "attribution": "Air-quality data from Open-Meteo (open-meteo.com), based on CAMS (Copernicus Atmosphere Monitoring Service) ENSEMBLE data.",
@@ -639,7 +639,7 @@
   {
    "source": "openaq",
    "venue": "fortaleza",
-   "retrieved_at": "2026-12-27T16:05:17+00:00",
+   "retrieved_at": "2026-12-27T23:43:46+00:00",
    "kind": "station",
    "units": "ug/m3",
    "attribution": "Station data via OpenAQ (openaq.org); original measurements belong to the reporting agencies.",
@@ -668,28 +668,28 @@
   {
    "source": "waqi",
    "venue": "fortaleza",
-   "retrieved_at": "2026-12-27T16:05:18+00:00",
-   "observed_at": "2026-12-27T10:00:00-04:00",
+   "retrieved_at": "2026-12-27T23:43:47+00:00",
+   "observed_at": "2026-12-27T17:00:00-04:00",
    "kind": "station",
    "units": "aqi",
    "status": "far_station",
    "values": {
     "pm2_5": null,
     "pm10": null,
-    "no2": 1,
-    "o3": 14.3
+    "no2": 0.1,
+    "o3": 18.1
    },
    "values_ugm3_est": {
     "pm2_5": null
    },
    "detail": {
-    "aqi": 14,
+    "aqi": 18,
     "station": "Matoury Kalou, Guyane, France",
     "station_km": 1810.2,
     "max_station_km": 50.0,
     "attributions": [
-     "European Environment Agency",
      "ORA Guyane - Observatoire Régional de l&#039;Air de Guyane",
+     "European Environment Agency",
      "World Air Quality Index Project"
     ],
     "note": "AQI sub-indices (US EPA scale), not concentrations; values_ugm3_est inverts the EPA PM2.5 breakpoints so the reading can be compared with WHO guideline levels. Nearest station is 1810.2 km away, beyond the 50.0 km limit: it does not describe this venue."
